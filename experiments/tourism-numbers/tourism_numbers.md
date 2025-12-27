@@ -4,4 +4,5 @@ DOI: https://doi.org/10.2908/TOUR_DEM_TOTOT
   the data related with the outbound tourism are compiled from border 
   surveys. Surveys are generally conducted on monthly or quarterly
   basis.
-
+- Age > 15
+- Only personal trips are covered and not buisness trips.
